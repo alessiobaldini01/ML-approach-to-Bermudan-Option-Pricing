@@ -1,0 +1,1 @@
+This project analyzes and applies two machine learning techniques, neural networks and random trees, to address a Bermudan option pricing problem. The results are then compared to evaluate the two methodologies.
